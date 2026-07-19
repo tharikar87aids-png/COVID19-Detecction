@@ -1,0 +1,22 @@
+env/
+venv/
+.venv/
+
+# Virtual environment
+env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Uploaded files
+static/uploads/
+
+# Model files (optional)
+*.h5
+*.keras

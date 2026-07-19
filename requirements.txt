@@ -1,0 +1,9 @@
+tensorflow
+flask
+numpy
+opencv-python
+pillow
+matplotlib
+pandas
+scikit-learn
+werkzeug
